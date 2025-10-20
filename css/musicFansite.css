@@ -1,0 +1,109 @@
+/* ===============================
+   fansite.css
+   =============================== */
+
+/* === RESET + FONTS === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0d0d0d;
+  color: #f1f1f1;
+  line-height: 1.6;
+}
+
+/* === HEADER === */
+header {
+  background: linear-gradient(90deg, #1c1c1c, #292929);
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 1.5em;
+  margin-top: .5em;
+}
+
+header nav a {
+  color: #f1f1f1;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #ff9800;
+}
+
+/* === MAIN === */
+main {
+  max-width: 1000px;
+  margin: 2em auto;
+  padding: 1em;
+}
+
+/* === FOOTER === */
+footer {
+position: fixed;
+  width: 100%   ;
+bottom: 0;
+right: 0;
+  background: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 1em;
+  font-size: 0.9em;
+}
+
+footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  margin-bottom: .5em;
+}
+
+footer a {
+  color: #ff9800;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* === FORMULAIRE CONTACT === */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 500px;
+  margin: 2em auto;
+}
+
+input, textarea {
+  padding: .8em;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 0.8em;
+  background: #ff9800;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background .3s;
+}
+
+button:hover {
+  background: #ffa733;
+}

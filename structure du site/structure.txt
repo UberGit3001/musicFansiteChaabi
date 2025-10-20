@@ -1,0 +1,22 @@
+musicFansite/
+│
+├── index.html
+├── actualites.html
+├── realisations.html
+├── evenements.html
+├── galerie.html
+├── contact.html
+│
+├── structure/
+│   └── structure.txt
+│
+├── css/
+│   └── musicFansite.css
+│
+├── img/
+│   ├── photos/
+│   └── logos/
+│
+├── videos/
+│
+└── README.md
